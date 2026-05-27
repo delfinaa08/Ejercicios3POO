@@ -1,0 +1,14 @@
+D:\DELFINA\COLEGIO\Lab.Programacion\GuiaEjercicio7\GuiaEjercicio7\bin\Debug\net8.0\GuiaEjercicio7.exe
+D:\DELFINA\COLEGIO\Lab.Programacion\GuiaEjercicio7\GuiaEjercicio7\bin\Debug\net8.0\GuiaEjercicio7.deps.json
+D:\DELFINA\COLEGIO\Lab.Programacion\GuiaEjercicio7\GuiaEjercicio7\bin\Debug\net8.0\GuiaEjercicio7.runtimeconfig.json
+D:\DELFINA\COLEGIO\Lab.Programacion\GuiaEjercicio7\GuiaEjercicio7\bin\Debug\net8.0\GuiaEjercicio7.dll
+D:\DELFINA\COLEGIO\Lab.Programacion\GuiaEjercicio7\GuiaEjercicio7\bin\Debug\net8.0\GuiaEjercicio7.pdb
+D:\DELFINA\COLEGIO\Lab.Programacion\GuiaEjercicio7\GuiaEjercicio7\obj\Debug\net8.0\GuiaEjercicio7.GeneratedMSBuildEditorConfig.editorconfig
+D:\DELFINA\COLEGIO\Lab.Programacion\GuiaEjercicio7\GuiaEjercicio7\obj\Debug\net8.0\GuiaEjercicio7.AssemblyInfoInputs.cache
+D:\DELFINA\COLEGIO\Lab.Programacion\GuiaEjercicio7\GuiaEjercicio7\obj\Debug\net8.0\GuiaEjercicio7.AssemblyInfo.cs
+D:\DELFINA\COLEGIO\Lab.Programacion\GuiaEjercicio7\GuiaEjercicio7\obj\Debug\net8.0\GuiaEjercicio7.csproj.CoreCompileInputs.cache
+D:\DELFINA\COLEGIO\Lab.Programacion\GuiaEjercicio7\GuiaEjercicio7\obj\Debug\net8.0\GuiaEjercicio7.dll
+D:\DELFINA\COLEGIO\Lab.Programacion\GuiaEjercicio7\GuiaEjercicio7\obj\Debug\net8.0\refint\GuiaEjercicio7.dll
+D:\DELFINA\COLEGIO\Lab.Programacion\GuiaEjercicio7\GuiaEjercicio7\obj\Debug\net8.0\GuiaEjercicio7.pdb
+D:\DELFINA\COLEGIO\Lab.Programacion\GuiaEjercicio7\GuiaEjercicio7\obj\Debug\net8.0\GuiaEjercicio7.genruntimeconfig.cache
+D:\DELFINA\COLEGIO\Lab.Programacion\GuiaEjercicio7\GuiaEjercicio7\obj\Debug\net8.0\ref\GuiaEjercicio7.dll
