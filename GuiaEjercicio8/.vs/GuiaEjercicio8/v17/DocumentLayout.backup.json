@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\DELFINA\\COLEGIO\\Lab.Programacion\\GuiaEjercicio8\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{34AAE26A-DAC6-44E2-804E-38D8A062660D}|GuiaEjercicio8\\GuiaEjercicio8.csproj|d:\\delfina\\colegio\\lab.programacion\\guiaejercicio8\\guiaejercicio8\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34AAE26A-DAC6-44E2-804E-38D8A062660D}|GuiaEjercicio8\\GuiaEjercicio8.csproj|solutionrelative:guiaejercicio8\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34AAE26A-DAC6-44E2-804E-38D8A062660D}|GuiaEjercicio8\\GuiaEjercicio8.csproj|d:\\delfina\\colegio\\lab.programacion\\guiaejercicio8\\guiaejercicio8\\perfilusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34AAE26A-DAC6-44E2-804E-38D8A062660D}|GuiaEjercicio8\\GuiaEjercicio8.csproj|solutionrelative:guiaejercicio8\\perfilusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PerfilUsuario.cs",
+              "DocumentMoniker": "D:\\DELFINA\\COLEGIO\\Lab.Programacion\\GuiaEjercicio8\\GuiaEjercicio8\\PerfilUsuario.cs",
+              "RelativeDocumentMoniker": "GuiaEjercicio8\\PerfilUsuario.cs",
+              "ToolTip": "D:\\DELFINA\\COLEGIO\\Lab.Programacion\\GuiaEjercicio8\\GuiaEjercicio8\\PerfilUsuario.cs",
+              "RelativeToolTip": "GuiaEjercicio8\\PerfilUsuario.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAADAAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T01:10:17.589Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\DELFINA\\COLEGIO\\Lab.Programacion\\GuiaEjercicio8\\GuiaEjercicio8\\Program.cs",
+              "RelativeDocumentMoniker": "GuiaEjercicio8\\Program.cs",
+              "ToolTip": "D:\\DELFINA\\COLEGIO\\Lab.Programacion\\GuiaEjercicio8\\GuiaEjercicio8\\Program.cs",
+              "RelativeToolTip": "GuiaEjercicio8\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T01:09:21.58Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

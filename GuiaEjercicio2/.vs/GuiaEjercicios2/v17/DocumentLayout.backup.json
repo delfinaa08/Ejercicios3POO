@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\DELFINA\\COLEGIO\\GuiaEjercicios2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BDE236AE-595D-476C-96C1-3DD52E21808F}|GuiaEjercicios2\\GuiaEjercicios2.csproj|e:\\delfina\\colegio\\guiaejercicios2\\guiaejercicios2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BDE236AE-595D-476C-96C1-3DD52E21808F}|GuiaEjercicios2\\GuiaEjercicios2.csproj|solutionrelative:guiaejercicios2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BDE236AE-595D-476C-96C1-3DD52E21808F}|GuiaEjercicios2\\GuiaEjercicios2.csproj|e:\\delfina\\colegio\\guiaejercicios2\\guiaejercicios2\\relojdigital.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BDE236AE-595D-476C-96C1-3DD52E21808F}|GuiaEjercicios2\\GuiaEjercicios2.csproj|solutionrelative:guiaejercicios2\\relojdigital.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RelojDigital.cs",
+              "DocumentMoniker": "E:\\DELFINA\\COLEGIO\\GuiaEjercicios2\\GuiaEjercicios2\\RelojDigital.cs",
+              "RelativeDocumentMoniker": "GuiaEjercicios2\\RelojDigital.cs",
+              "ToolTip": "E:\\DELFINA\\COLEGIO\\GuiaEjercicios2\\GuiaEjercicios2\\RelojDigital.cs",
+              "RelativeToolTip": "GuiaEjercicios2\\RelojDigital.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAkwDkAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T16:38:54.834Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\DELFINA\\COLEGIO\\GuiaEjercicios2\\GuiaEjercicios2\\Program.cs",
+              "RelativeDocumentMoniker": "GuiaEjercicios2\\Program.cs",
+              "ToolTip": "E:\\DELFINA\\COLEGIO\\GuiaEjercicios2\\GuiaEjercicios2\\Program.cs",
+              "RelativeToolTip": "GuiaEjercicios2\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T16:35:30.432Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
